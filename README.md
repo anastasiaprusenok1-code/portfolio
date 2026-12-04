@@ -3,7 +3,7 @@
 Design Lead / Senior Product Designer. Mobile apps and web funnels: FoodZee, Hairio, Ethnicity Web Funnel, Organic Fit, FaceLuv, Eve, ReadLead, EveryDoggy, Star, PetVet.
 
 - `index.html` — main version of the portfolio
-- `classic.html` — the first (classic) version
+- `mix.html` — the "Mix" version
 - `dc/` — page components and a small runtime that renders them
 - `img1/`, `img2/` — images and videos
 
